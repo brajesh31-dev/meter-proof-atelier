@@ -68,3 +68,12 @@ flowchart LR
 ## Provenance and scope
 
 Original artwork, code and fictional text. Conceptual reference: WHATWG HTML form elements standard; no source code copied. Public Framer Plinth Studio listing inspired only broad editorial typography, imagery and hierarchy, not source, layout or content. No real print calibration, safety, quality, production, financial, medical or health use. No client records, sign-in, analytics, payment or storage. Host request logs may exist. See [NOTICE](NOTICE.md), [SECURITY](SECURITY.md), [CONTRIBUTING](CONTRIBUTING.md).
+
+## Verified deployment — 30 December 2026 IST
+
+- [Live workbench](https://brajesh31-dev.github.io/meter-proof-atelier/bench.html); exact original source checkpoint [c6537e9](https://github.com/brajesh31-dev/meter-proof-atelier/commit/c6537e9e44a8565a8d0ac4e6bcf9120a2baacbc3), 36 complete files.
+- [Hosted Pages](https://github.com/brajesh31-dev/meter-proof-atelier/actions/runs/52599007346) verify/deploy succeeded. The verification logs confirm two Node tests and successful Chromium command; the exact fixture executes four widths and two motion preferences without relaxing assertions.
+- Independent verification of published model checked all 55,044 legal integer-bounded meter states against a separate explicit regional preference table, plus all 32 four-task mask/unknown combinations against an independent bit count.
+- Actual deployed browser: default attributes 0/10/3/7/5/5 with Middle/Optimum/50.0%; value 8 with Sketch and Caption completed yielded High/Suboptimal/80.0%, progress 2/4 and 50%. Unknown removed the actual progress value attribute with local checklist preserved; Undo restored the value and determinate receipt. Invalid draft low 9 above high 7 disabled Apply. Reset restored original meter and progress 0/4; Dense preset yielded attributes 0/10/3/7/9/2 and Low/Least favorable/20.0%.
+- [CodeQL](https://github.com/brajesh31-dev/meter-proof-atelier/actions/runs/52599007327) passed both language jobs, extracted all four JavaScript runtime/test files and both workflow files, reported 4/4 JavaScript and 2/2 Actions and uploaded results. CodeQL, Dependabot, Malware and Secret scanning showed zero open alerts at inspection; main only, zero open PRs/issues, 16 topics and Discussions enabled. This is a point-in-time observation, not security certification or a real quality assessment.
+- No packages, license, release, or registry distribution is asserted; the workbench uses a fictional bounded scalar and checklist only.
