@@ -1,0 +1,3 @@
+# Accessibility
+
+Every native number, checkbox, select, meter and progress element has a visible label. Use keyboard arrows for numeric increments, Space for checkboxes and standard button activation; touch uses the same controls. Focus outlines remain visible. The native meter and progress retain their genuine semantics and updated fallback text. Region, category, normalized value, task count and indeterminate state are visible text, not color alone. A live draft status explains invalid inputs, and disabled Apply prevents invalid commits. Reduced-motion preference disables site transitions/scroll animation. This is not a comprehensive conformance assertion.
