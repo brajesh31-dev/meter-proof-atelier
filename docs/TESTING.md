@@ -1,0 +1,3 @@
+# Verification
+
+Run npm test: exhaustive valid integer meter states across all six properties, compare independent explicit membership groups and category table; all 32 checklist/unknown states and invalid examples. Browser suite uses pinned test-only Playwright with existing Chrome. Verify all routes/artwork, actual native meter numeric DOM properties, progress max, literal value attribute and position -1 if indeterminate, text labels, native keyboard/touch, invalid-order disabled Apply, Undo/Reset, preset archive, full completion, 404 and strict viewport overflow at 320/390/768/1280 widths with reduced and normal motion. Source checks precede hosted jobs; no passing hosted claim until actual execution.
